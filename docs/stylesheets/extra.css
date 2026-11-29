@@ -55,6 +55,13 @@
   font-family: var(--md-code-font);
 }
 
+/* Page Revision History section: smaller type */
+.md-source-file__heading,
+.md-source-file__version,
+.md-source-file {
+  font-size: 0.64rem;
+}
+
 .md-source-file__version::before {
   --md-version-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 13 13 20 4 11V4h7z'/%3E%3Ccircle cx='8' cy='8' r='1'/%3E%3C/svg%3E");
   content: "";
