@@ -1,0 +1,13 @@
+{
+  "name": "docs-blogs",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Documentation and Blogging",
+  "scripts": {
+    "spellcheck": "cspell lint --no-progress \"**/*.md\"",
+    "spellcheck:verbose": "cspell lint \"**/*.md\""
+  },
+  "devDependencies": {
+    "cspell": "^9.0.0"
+  }
+}
