@@ -47,3 +47,9 @@ zensical
 zinit
 arithmatex
 linenums
+bcmwl
+dkms
+balena
+rdisk
+diskutil
+pyproject

@@ -94,19 +94,36 @@ nav = [
           { "Tutorial" = "tech-docs/devtools/tmux/tutorial/index.md" },
         ] },
       ] },
-      { "OS" = [
+      { "OS related" = [
         "tech-docs/os/index.md",
         { "macOS" = [
           "tech-docs/os/macos/index.md",
-          { "Explanation" = "tech-docs/os/nix/explanation/index.md" },
-          { "How To" = "tech-docs/os/nix/how-to/index.md" },
-          { "Reference" = "tech-docs/os/nix/reference/index.md" },
-          { "Tutorial" = "tech-docs/os/nix/tutorial/index.md" },
+          { "Explanation" = [{Explanation = "tech-docs/os/nix/explanation/index.md"}, "tech-docs/os/macos/explanation/index.md"]},
+          { "How To" = [
+            "tech-docs/os/macos/how-to/index.md",
+            { "RDP to Ubuntu" = "tech-docs/os/macos/how-to/rdp-ubuntu.md" },
+          ] },
+          { "Reference" = [{Reference = "tech-docs/os/nix/reference/index.md"}, "tech-docs/os/macos/reference/index.md"]},
+          { "Tutorial" = [{Tutorial = "tech-docs/os/nix/tutorial/index.md"}, "tech-docs/os/macos/tutorial/index.md"]},
           ] },
         { "Unix / Linux" = [
           "tech-docs/os/nix/index.md",
-          { "Explanation" = "tech-docs/os/nix/explanation/index.md" },
-          { "How To" = "tech-docs/os/nix/how-to/index.md" },
+          { "Explanation" = [
+            "tech-docs/os/nix/explanation/index.md", 
+            { "My Unix Journey" = "tech-docs/os/nix/explanation/my-unix-journey.md" }, 
+          ] },
+          { "How To" = [
+            "tech-docs/os/nix/how-to/index.md",
+            { "Install" = [
+              "tech-docs/os/nix/how-to/install/index.md",
+              { " Ubuntu on mac mini" = "tech-docs/os/nix/how-to/install/install-ubuntu-on-intel-mac-mini.md" },
+            ]},
+            { "Configure" = [
+              "tech-docs/os/nix/how-to/configure/index.md",
+              { "WiFi driver on Ubuntu mac mini" = "tech-docs/os/nix/how-to/configure/configure-wifi-driver-ubuntu-intel-mac-mini.md" },
+              { "Remote Desktop to Ubuntu" = "tech-docs/os/nix/how-to/configure/configure-rdp-ubuntu.md" },
+          ]},
+        ]},
           { "Reference" = "tech-docs/os/nix/reference/index.md" },
           { "Tutorial" = "tech-docs/os/nix/tutorial/index.md" },
           ] },
@@ -120,7 +137,7 @@ nav = [
         { "ZSH" = [
           "tech-docs/os/zsh/index.md",
           { "Explanation" = "tech-docs/os/zsh/explanation/index.md" },
-          { "How To" = "tech-docs/os/zsh/how-to/index.md" },
+          { "How To" = [{"How To" = "tech-docs/os/zsh/how-to/index.md"}, {Configure = "tech-docs/os/zsh/how-to/configure.md"}, {Install = "tech-docs/os/zsh/how-to/install.md"}]},
           { "Reference" = "tech-docs/os/zsh/reference/index.md" },
           { "Tutorial" = "tech-docs/os/zsh/tutorial/index.md" },
           ] },
@@ -145,7 +162,7 @@ nav = [
           "tech-docs/platforms/material-mkdocs/index.md",
           { "Explanation" = "tech-docs/platforms/material-mkdocs/explanation/index.md" },
           { "How To" = "tech-docs/platforms/material-mkdocs/how-to/index.md" },
-          { "Reference" = "tech-docs/platforms/material-mkdocs/reference/index.md" },
+          { "Reference" = [{Reference = "tech-docs/platforms/material-mkdocs/reference/index.md"}, {"Useful Links" = "tech-docs/platforms/material-mkdocs/reference/useful-links.md"}] },
           { "Tutorial" = "tech-docs/platforms/material-mkdocs/tutorial/index.md" },
           ] },
       "tech-docs/tags.md",

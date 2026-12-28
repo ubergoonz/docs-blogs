@@ -1,6 +1,5 @@
 ---
 icon: material/robot-love
-status: draft
 ---
 
 # :material-robot-love: AI Augmented Development

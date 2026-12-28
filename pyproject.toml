@@ -8,5 +8,6 @@ dependencies = []
 
 [dependency-groups]
 dev = [
+    "tomlkit>=0.13",
     "zensical>=0.1.4",
 ]

@@ -39,55 +39,76 @@ flowchart LR
 
 ## Directory Structure
 
-=== "Directory Structure"
+```text
+📂 .
+├── 📂 .github/
+│   ├── 🧾 dependabot.yml
+│   ├── 📂 skills/
+│   │   └── 📂 ste-documentation/
+│   │       └── 📝 SKILL.md
+│   └── 📂 workflows/
+│       └── 🧾 docs.yml
+├── 📂 _local-scripts/
+│   ├── 💻 run-cspell.sh
+│   ├── 💻 start-zensical.sh
+│   ├── 💻 update-navigation-zensical-toml.sh
+│   ├── 🐍 update_navigation.py
+│   └── 💻 upgrade-zensical.sh
+├── 📂 docs/
+│   ├── 📂 about/
+│   │   ├── 📂 page-status/
+│   │   ├── 📂 puml/
+│   │   └── ... site guides, policies, and status pages
+│   ├── 📂 assets/                 # Logo and favicon
+│   ├── 📂 blog/
+│   │   ├── 📂 posts/              # Blog articles and post metadata
+│   │   ├── 🧾 .authors.yml
+│   │   ├── 📝 index.md
+│   │   └── 📝 tags.md
+│   ├── 📂 includes/
+│   ├── 📂 javascripts/
+│   ├── 📂 overrides/
+│   │   └── 📂 partials/
+│   ├── 📂 references/
+│   ├── 📂 stylesheets/
+│   ├── 📂 tech-docs/
+│   │   ├── 📂 ai-aug-dev/
+│   │   │   └── 📂 github-copilot/
+│   │   ├── 📂 devtools/
+│   │   │   ├── 📂 ghostty/
+│   │   │   ├── 📂 starship/
+│   │   │   └── 📂 tmux/
+│   │   ├── 📂 os/
+│   │   │   ├── 📂 macos/
+│   │   │   ├── 📂 nix/
+│   │   │   ├── 📂 win/
+│   │   │   └── 📂 zsh/
+│   │   ├── 📂 platforms/
+│   │   │   ├── 📂 github/
+│   │   │   ├── 📂 gitlab/
+│   │   │   └── 📂 material-mkdocs/
+│   │   ├── 📝 index.md
+│   │   └── 📝 tags.md
+│   └── 📝 index.md
+├── 📂 tests/
+├── 🐍 main.py
+├── ⚙️ pyproject.toml
+├── 📝 README.md
+├── 🔒 uv.lock
+└── ⚙️ zensical.toml
+```
 
-    ```bash
-    .
-    ├── 📂 docs
-    │   ├── 📂 about
-    │   │   ├── site-architecture.md
-    │   │   └── ...
-    │   ├── 📂 assets
-    │   │   ├── 📂 images
-    │   │   └── 📂 javascripts
-    │   ├── index.md
-    │   ├── 📂 blog
-    │   │   ├── 📂 posts
-    │   │   └── ...
-    │   ├── 📂 docs
-    │   │   ├── 📂 automation
-    │   │   ├── 📂 github-copilot
-    │   │   └── ...
-    │   ├── 📂 open-source
-    │   │   ├── 📂 contributions
-    │   │   ├── 📂 projects
-    │   │   └── ...
-    │   ├── 📂 overrides
-    │   │   ├── 📂 partials
-    │   │   └── ...
-    │   └── ...
-    ├── 📄 mkdocs.yml
-    ├── 📂 .github
-    │   └── 📂 workflows
-    │       └── 📄 gh-pages.yml
-    ├── .gitignore
-    ├── 📄 LICENSE
-    ├── 📄 README.md
-    └── 📄 requirements.txt
-    ```
-=== "Details"
+File icons: 🧾 YAML, 💻 shell script, 🐍 Python, 📝 Markdown, ⚙️ TOML, 🔒 lockfile.
 
-    - `📂 docs`: Contains all the Markdown files and assets for the website.
-        - `📂 about`: Contains documentation about the site architecture and other related information.
-        - `📂 assets`: Contains CSS, images, and JavaScript files used in the website.
-        - `📂 blog`: Contains all blog posts
-        - `📂 documentation`: Contains various sections of the documentation, such as getting started, guides, and reference.
-        - `📂 overrides`: Contains override configurations to the default templates of Material MkDocs
-        - `mkdocs.yml`: The configuration file for MkDocs, which defines the structure and settings of the website.
-        - `.github`: Contains GitHub Actions workflows for automating the build and deployment process.
-            - `workflows`: Contains the workflow files for GitHub Actions.
-                - `gh-pages.yml`: The workflow file that defines the steps to build and deploy the website to GitHub Pages.
-        - `.gitignore`: Specifies files and directories that should be ignored by Git.
-        - `LICENSE`: The license file for the project.
-        - `README.md`: The main README file for the project, providing an overview and instructions.
-        - `requirements.txt`: Lists the Python packages required for the project, including MkDocs and any plugins used.
+- `docs/` contains the Markdown source, media, styles, scripts, and template
+  overrides used to build the site.
+- `docs/tech-docs/` groups technical documentation by topic. Each topic can
+  contain `explanation/`, `how-to/`, `reference/`, and `tutorial/` sections;
+  section and topic `index.md` files provide their landing pages.
+- `_local-scripts/` contains helper scripts for local development and
+  maintenance. `tests/` contains automated tests for project utilities.
+- `zensical.toml` configures the site and its navigation. `pyproject.toml` and
+  `uv.lock` define the Python project and its locked dependencies.
+- `.github/skills/` contains repository-specific GitHub Copilot skills.
+- `.github/workflows/docs.yml` builds and deploys the site. Zensical writes the
+  generated site to `site/`; that output is not the Markdown source tree.

@@ -37,7 +37,7 @@ Thanks to the Internet, I was able to learn more about Unix and Linux, and I sta
       - The thrill of using `vi` for the first time, and the confusion of dealing with different Unix flavors.
       - Learning about file permissions and the power of shell scripting.
       - The joy of compiling kernel because we need to expand storage on SunOS, even if it took hours to get right!
-      - Wrote my first shell scripts to automate tasks, like backups and log management
+      - Wrote my first shell scripts to automate tasks, like backups and log management.
 
 ## 2001 - 2004: The Enterprise Era 🐧
 

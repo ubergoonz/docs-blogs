@@ -1,6 +1,6 @@
 ---
 icon: material/head-question
-status: draft
+status: published
 tags:
     - nix
     - unix
@@ -8,3 +8,6 @@ tags:
 ---
 
 # :material-head-question: How To
+
+- [How to install ...](./install/index.md)
+- [How to configure ...](./configure/index.md)

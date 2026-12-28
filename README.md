@@ -6,6 +6,20 @@ Start the local Zensical preview from any directory:
 /path/to/docs-blogs/_local-scripts/start-zensical.sh
 ```
 
+## Tech Docs navigation
+
+After adding Markdown files under `docs/tech-docs`, run:
+
+```sh
+uv sync --locked
+./_local-scripts/update-navigation-zensical-toml.sh
+```
+
+The script adds missing pages to the Tech Docs navigation, preserving existing
+labels, ordering, and links. New groups and page labels come from directory and
+file names; review them in [zensical.toml](zensical.toml). Existing incorrect or
+stale links are not changed or removed.
+
 ## Spell checking
 
 All Markdown files are spell-checked with [cspell](https://cspell.org/), configured
@@ -19,6 +33,19 @@ npm run spellcheck
 ```
 
 The check also runs in CI on every push and pull request.
+
+## STE-inspired documentation review
+
+Ask GitHub Copilot to use the repository's
+[`ste-documentation` skill](.github/skills/ste-documentation/SKILL.md) with a
+file or directory, for example:
+
+```text
+/ste-documentation docs/tech-docs/devtools/ghostty/
+```
+
+The skill reports clarity suggestions without editing by default. It applies
+ASD-STE100-inspired principles, but does not certify compliance with the standard.
 
 ## Matrix theme
 

@@ -1,5 +1,4 @@
 ---
-status: published
 icon: material/bookshelf
 tags:
     - docs

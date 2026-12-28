@@ -7,6 +7,13 @@ status: published
 ## Overview
 This page provides guidelines for styling and formatting content within the documentation. Consistent styling helps improve readability and user experience.
 
+The center content panel has its own border and background. On blog posts, this
+frame surrounds only the article, keeping the author metadata and "Back to index"
+panel separate. Side panels appear beside the article on desktop and above it on
+smaller screens.
+Blog sidebar text is smaller than the article text to keep navigation and author
+details compact. The author image sits above the full-width author description.
+
 ## Text Formatting
 
 - **Headings**: Uses headings to structure content. Use `#` for main headings, `##` for subheadings, and so on.

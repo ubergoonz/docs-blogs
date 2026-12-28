@@ -120,6 +120,10 @@ body { isolation: isolate; }
 .md-content {
   min-width: 0;
   margin-bottom: 1.6rem;
+}
+
+.md-content:not(.md-content--post),
+.md-content--post > .md-content__inner {
   border: 1px solid var(--matrix-line);
   border-radius: 8px;
   background: var(--matrix-panel);
@@ -127,6 +131,11 @@ body { isolation: isolate; }
 }
 
 .md-content__inner { margin: 0 1.3rem 1.3rem; padding-top: 0; }
+.md-content--post > .md-content__inner {
+  min-width: 0;
+  margin: 0;
+  padding: 0 1.3rem 1.3rem;
+}
 .md-path { padding: 0.6rem 1.3rem 0; }
 .matrix-terminal-bar {
   display: flex;
@@ -178,7 +187,7 @@ body { isolation: isolate; }
 }
 
 @media screen and (min-width: 76.25em) {
-  .md-sidebar--primary {
+  .md-sidebar--primary, .md-sidebar--post {
     padding-right: 0.6rem;
   }
 }
@@ -189,6 +198,16 @@ body { isolation: isolate; }
 }
 
 .md-nav { font-family: var(--md-code-font); font-size: 0.6rem; }
+.md-sidebar--post .md-nav { font-size: 0.55rem; }
+.md-sidebar--post .md-post__authors { font-size: 0.45rem; }
+.md-sidebar.md-sidebar--post .md-post__profile,
+.md-sidebar.md-sidebar--post .md-post__profile:only-child {
+  flex-direction: column;
+  align-items: stretch;
+  font-size: inherit;
+  text-align: start;
+}
+.md-sidebar.md-sidebar--post .md-profile__description { font-size: inherit; }
 .md-nav__title { color: var(--matrix-green); background: transparent; box-shadow: none; }
 .md-nav__title::before { content: "// "; color: var(--matrix-green); }
 .md-nav__link--active { color: var(--matrix-green); }
@@ -236,6 +255,9 @@ body { isolation: isolate; }
 .matrix-rain-toggle:focus-visible { outline: 2px solid var(--matrix-green); outline-offset: 4px; }
 
 @media screen and (max-width: 76.234375em) {
+  .md-sidebar--post {
+    padding-bottom: 0.6rem;
+  }
   .md-sidebar--primary, .md-nav--primary .md-nav {
     background: var(--matrix-chrome);
   }
@@ -245,6 +267,7 @@ body { isolation: isolate; }
   .md-main__inner { margin-top: 0.8rem; }
   .md-content { margin: 0 0.6rem 1rem; }
   .md-content__inner { margin: 0 0.9rem 1rem; }
+  .md-content--post > .md-content__inner { padding: 0 0.9rem 1rem; }
   .md-path { padding-inline: 0.9rem; }
   .matrix-terminal-bar { gap: 10px; letter-spacing: 0; }
   .matrix-online { display: none; }
@@ -252,5 +275,6 @@ body { isolation: isolate; }
 
 @media print {
   #matrix-rain, .matrix-veil, .md-header__inner > .matrix-controls, .matrix-terminal-bar { display: none; }
-  .md-content { border: 0; box-shadow: none; background: transparent; }
+  .md-content:not(.md-content--post),
+  .md-content--post > .md-content__inner { border: 0; box-shadow: none; background: transparent; }
 }

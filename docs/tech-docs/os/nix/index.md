@@ -1,15 +1,15 @@
 ---
-icon: octicons/terminal-16
+icon: simple/linux
 title: Unix / Linux
 tags:
     - nix
     - unix
     - solaris
     - linux
-status: draft
+status: published
 ---
 
-# :octicons-terminal-16: Unix / Linux
+# :simple-linux: Unix / Linux
 
 {==
 
