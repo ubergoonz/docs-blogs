@@ -80,6 +80,8 @@ Once Ubuntu boots from the internal drive, complete the initial setup prompts to
 Check on the other useful configuration guides
 
 - [How to configure WiFi driver on intel-mac-mini](../configure/configure-wifi-driver-ubuntu-intel-mac-mini.md)
+- [How to configure RDP on Ubuntu](../configure/configure-rdp-ubuntu.md)
+- [How to connect to Ubuntu via RDP](../../../macos/how-to/rdp-ubuntu.md)
 
 ## Troubleshooting
 
