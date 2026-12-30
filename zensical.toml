@@ -111,6 +111,7 @@ nav = [
           { "Explanation" = [
             "tech-docs/os/nix/explanation/index.md", 
             { "My Unix Journey" = "tech-docs/os/nix/explanation/my-unix-journey.md" }, 
+            { "RDP Differences on Ubuntu" = "tech-docs/os/nix/explanation/rdp-diff-ubuntu.md" }, 
           ] },
           { "How To" = [
             "tech-docs/os/nix/how-to/index.md",
