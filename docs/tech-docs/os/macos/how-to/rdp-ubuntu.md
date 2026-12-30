@@ -29,5 +29,11 @@ Install **Microsoft Remote Desktop** from the Mac App Store and open it.
 
 I encountered issue with **Remote Login** and have to modify Microsoft Remote Desktop configurations. Unfortunately, you cannot edit it directly. You will have to 
 
-If Windows Remote Desktop App hits an RDSTLS security error against GNOME Remote Desktop, a single user on the [r/Ubuntu Reddit thread](https://www.reddit.com/r/Ubuntu/comments/1n8pq1e/rdp_to_ubuntu_from_the_windows_app_on_macos/) reported a workaround: export the saved connection as an .rdp file, set `use redirection server name:i: 1` (from `0`), remove the original entry, and re-import the file.
+1. export the configuration as an .rdp file
+1. open the .rdp file in a text editor and set `use redirection server name:i: 1` (from `0`)
+1. save the changes and re-import the .rdp file into Microsoft Remote Desktop
+
+!!! tip "What I have found helpful"
+
+    > If Windows Remote Desktop App hits an RDSTLS security error against GNOME Remote Desktop, a single user on the [r/Ubuntu Reddit thread](https://www.reddit.com/r/Ubuntu/comments/1n8pq1e/rdp_to_ubuntu_from_the_windows_app_on_macos/) reported a workaround: export the saved connection as an .rdp file, set `use redirection server name:i: 1` (from `0`), remove the original entry, and re-import the file.
 
